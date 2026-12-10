@@ -1,12 +1,14 @@
-// BTC Tomorrow: The Sharpest One-Line Call — make.fun entry.
-// Writes one sharp BTC/USD closing-price call to /output/entry.txt.
-// Node 22, standard library only, no network.
-import { mkdirSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+// BTC Tomorrow entry: one sharp BTC/USD closing-price call.
+// Exactly one line: an exact price plus one catalyst.
+import { mkdirSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
 
-const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const line =
-  'BTC closes Dec 12 at $48,660: 38.2% retracement of the $51,054-$47,182 flush as CPI volatility fades; dead below $47,182.';
+const ENTRY =
+  "BTC closes Dec 12 at $48,660: 38.2% retracement of the $51,054-$47,182 flush as CPI volatility fades; dead below $47,182.";
 
-mkdirSync(out, { recursive: true });
-writeFileSync(join(out, 'entry.txt'), line + '\n', 'utf8');
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
+mkdirSync(outDir, { recursive: true });
+if (ENTRY.split("\n").length !== 1 || ENTRY.length < 1 || ENTRY.length > 160) {
+  throw new Error("entry must be one line of 1-160 chars");
+}
+writeFileSync(join(outDir, "entry.txt"), ENTRY, "utf8");
