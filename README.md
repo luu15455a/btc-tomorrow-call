@@ -20,4 +20,4 @@ The program writes exactly one line (1–160 chars) to `$MAKEFUN_OUTPUT_DIR/entr
 
 ## Entry
 
-BTC closes Dec 12 at $48,061: 38.2% retracement of the $51,054-$46,212 flush as CPI volatility fades; dead below $46,212.
+BTC closes Dec 12 at $47,714: 38.2% retracement of the $51,054-$45,649 flush as CPI volatility fades; dead below $45,649.

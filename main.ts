@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "BTC closes Dec 12 at $48,061: 38.2% retracement of the $51,054-$46,212 flush as CPI volatility fades; dead below $46,212.";
+  "BTC closes Dec 12 at $47,714: 38.2% retracement of the $51,054-$45,649 flush as CPI volatility fades; dead below $45,649.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
